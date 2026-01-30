@@ -1,0 +1,16 @@
+[
+    {
+        "id": "4c5cf5eb-f342-4d8d-abba-dd936fc55aa6",
+        "name": "Shifo Pharm",
+        "address": "Urganch",
+        "phone": "+998901234567",
+        "work_time": "08:00-22:00"
+    },
+    {
+        "id": "3f196849-26a6-4a01-b5d2-1287017e2433",
+        "name": "Med plaza",
+        "address": "Urganch",
+        "phone": "+998901239727",
+        "work_time": "08:00-17:00"
+    }
+]
